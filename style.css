@@ -1,0 +1,52 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+.msg-content{
+    position: relative;
+}
+
+button{
+    border: none;
+}
+body{
+    font-family: 'poppins';
+}
+.myDiv{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    
+}
+.tal-modal{
+    position: absolute;
+    opacity: 0;
+    visibility: hidden;
+
+    transition: all 0.3s ease-in-out;
+    background-color: #eee;
+}
+.tal-modal .modal-content{
+    width: 500px;
+    border: 1px solid #ccc;
+}
+.tal-modal .modal-content .tal-modal-head{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 10px;
+    background-color: rgba(0,0,0,0.4);
+}
+.tal-modal .modal-content .tal-modal-head button{
+    display: inline-block;
+    font-size: 30px;
+    background-color: transparent;
+}
+.tal-modal .modal-content .tal-modal-body p{
+    padding: 10px;
+}
+.tal-modal .modal-content .tal-modal-footer{
+    text-align: center;
+    padding: 10px;
+}
